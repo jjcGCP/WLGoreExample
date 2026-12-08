@@ -21,6 +21,11 @@ You can configure your GCP project and BigQuery dataset via **environment variab
 | `v1/scripts/deploy_cloud_run.sh` & `v2/scripts/deploy_cloud_run.sh` | Lines 5–10 | `PROJECT_ID="${1:-YOUR_GCP_PROJECT_ID}"`, `BQ_DATASET="${3:-WL_Gore}"` |
 | `.env.example` | Lines 1–5 | Template for local CLI/server environment variables |
 
+### Prerequisites
+
+- **Python**: **3.11+** (tested on **Python 3.13**; Cloud Run container uses `python:3.13-slim`)
+- **Google Cloud CLI (`gcloud`)** with Application Default Credentials (`gcloud auth application-default login`)
+
 ### Quickstart (Environment Variables — Recommended)
 
 ```bash
