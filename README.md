@@ -2,6 +2,12 @@
 
 Deterministic 6-stage Google Cloud BigQuery + Vertex AI (`Gemini`) patent prior-art search funnel with pre-run cost estimation, hard budget gates, turn-by-turn audit logging, zero-LLM citation verification, FastAPI REST + MCP server, and Cloud Run deployment.
 
+## Architecture Overview (`v1`)
+
+![Patent Prior-Art Funnel Architecture (v1)](docs/architecture_v1.png)
+
+Download editable slide: [docs/architecture_v1.pptx](docs/architecture_v1.pptx)
+
 ## Versions Included
 
 | Folder | Highlights | Included Sample Briefs |
