@@ -1,0 +1,63 @@
+{
+  "brief_id": "gore_eptfe_vascular_graft_v1",
+  "title": "Expanded PTFE (ePTFE) Microporous Stented & Self-Sealing Vascular Grafts",
+  "description": "Prior-art and landscape census for implantable ePTFE/fluoropolymer tubular vascular grafts featuring microporous node-and-fibril wall architecture with stent reinforcement or puncture-resealing barriers.",
+  "technical_elements": [
+    {
+      "id": 1,
+      "name": "Expanded PTFE / Fluoropolymer Tubular Graft",
+      "description": "An implantable tubular graft or conduit constructed from expanded polytetrafluoroethylene (ePTFE), PTFE, or fluoropolymer material.",
+      "distinctive_keywords": ["eptfe", "polytetrafluoroethylene", "ptfe", "fluoropolymer"],
+      "synonyms": ["expanded polytetrafluoroethylene", "tubular graft", "vascular graft", "fluoropolymer tube"],
+      "proximity_pairs": [["expanded", "polytetrafluoroethylene"], ["ptfe", "graft"], ["eptfe", "tubular"]]
+    },
+    {
+      "id": 2,
+      "name": "Microporous Node-and-Fibril Wall Microstructure",
+      "description": "A controlled porous or microporous wall microstructure characterized by nodes and fibrils, controlled internodal distance, or layered porous membranes.",
+      "distinctive_keywords": ["microporous", "fibril", "internodal", "microstructure"],
+      "synonyms": ["porous membrane", "nodes and fibrils", "porous layer", "pore size", "permeable wall"],
+      "proximity_pairs": [["node", "fibril"], ["porous", "membrane"], ["microporous", "layer"]]
+    },
+    {
+      "id": 3,
+      "name": "Structural Stent Support or Puncture-Resealing Barrier",
+      "description": "Structural reinforcement via self-expanding or helical stent elements, or an elastomeric/resealable layer that reduces needle puncture leakage.",
+      "distinctive_keywords": ["stent", "resealable", "puncture", "elastomer", "nitinol"],
+      "synonyms": ["self-expanding stent", "stent-graft", "needle puncture", "self-sealing", "helical wire", "reduced leakage"],
+      "proximity_pairs": [["needle", "puncture"], ["self", "expanding"], ["stent", "graft"], ["reduced", "leakage"]]
+    },
+    {
+      "id": 4,
+      "name": "Endoluminal / Vascular Implantation & Fluid Sealing",
+      "description": "Designed for endoluminal, vascular, or arteriovenous access implantation with controlled fluid sealing, blood compatibility, or catheter delivery.",
+      "distinctive_keywords": ["endoluminal", "arteriovenous", "hemostasis", "catheter"],
+      "synonyms": ["vascular prosthesis", "blood vessel", "implantable device", "fluid loss", "dialysis access"],
+      "proximity_pairs": [["vascular", "graft"], ["fluid", "leakage"], ["implantable", "device"]]
+    }
+  ],
+  "search_parameters": {
+    "cpc_prefixes": ["A61F2/07", "A61F2/06", "A61L27/507", "A61L27/16", "B29K2027/18"],
+    "assignees": ["GORE", "MEDTRONIC", "COOK", "BARD", "TERUMO", "ABBOTT", "BOSTON SCIENTIFIC"],
+    "broad_keywords": ["eptfe", "polytetrafluoroethylene", "vascular graft", "stent graft", "puncture"],
+    "min_pub_year": 2000,
+    "max_pub_year": 2026,
+    "include_forward_citations": true,
+    "include_backward_citations": true,
+    "embedding_seed_top_k": 2500
+  },
+  "seed_patents": [
+    "US-11547548-B2",
+    "US-11259910-B2",
+    "US-8906087-B2",
+    "US-9539360-B2"
+  ],
+  "funnel_targets": {
+    "stage1_max_docs": 25000,
+    "stage2_top_k": 3000,
+    "stage3_max_survivors": 300,
+    "stage3_reject_audit_rate": 0.05,
+    "stage3_reject_audit_cap": 30,
+    "stage4_top_k": 50
+  }
+}

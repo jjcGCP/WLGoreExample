@@ -1,0 +1,93 @@
+{
+  "title": "Burrito Breather",
+  "summary": "A reusable wrap with a microporous vent patch that lets steam out so tortillas don't go soggy, plus a thermochromic stripe that shows when it's cool enough to bite.",
+  "elements": [
+    {
+      "id": 1,
+      "feature": "Reusable flexible wrap for a handheld hot food",
+      "distinctive_keywords": [
+        "reusable food wrap",
+        "burrito wrapper",
+        "tortilla wrap holder"
+      ],
+      "synonyms": [
+        "food sleeve",
+        "washable wrapper",
+        "sandwich wrap",
+        "handheld food holder",
+        "food pouch"
+      ]
+    },
+    {
+      "id": 2,
+      "feature": "Microporous vent patch releasing steam from the wrap",
+      "distinctive_keywords": [
+        "microporous vent",
+        "breathable membrane patch",
+        "steam release vent"
+      ],
+      "synonyms": [
+        "vapour-permeable window",
+        "moisture vapor permeable membrane",
+        "breathable panel",
+        "porous vent insert",
+        "steam venting region",
+        "moisture permeable liner",
+        "water-vapor-permeable pellicle",
+        "steam venting perforations"
+      ]
+    },
+    {
+      "id": 3,
+      "feature": "Thermochromic stripe indicating the food is cool enough to eat",
+      "distinctive_keywords": [
+        "thermochromic indicator",
+        "temperature indicating stripe",
+        "colour change ink"
+      ],
+      "synonyms": [
+        "temperature sensitive ink",
+        "heat indicating label",
+        "colour changing temperature indicator",
+        "thermochromic pigment band",
+        "safe-to-eat temperature indicator",
+        "reversible thermochromic display",
+        "temperature sensitive display"
+      ]
+    },
+    {
+      "id": 4,
+      "feature": "Moisture management that keeps the tortilla or bread from going soggy",
+      "distinctive_keywords": [
+        "prevent sogginess",
+        "moisture control",
+        "condensation reduction"
+      ],
+      "synonyms": [
+        "keep crisp",
+        "reduce condensation",
+        "anti-soggy",
+        "moisture escape",
+        "crispness retention"
+      ]
+    }
+  ],
+  "search_parameters": {
+    "cpc_codes": [],
+    "assignees": [],
+    "broader_keywords": [
+      "food wrap",
+      "steam vent",
+      "thermochromic"
+    ],
+    "citations": {
+      "forward": true,
+      "backward": true
+    },
+    "date_range": {
+      "start": "2000-01-01",
+      "end": "2026-11-30"
+    }
+  },
+  "seed_patents": []
+}
